@@ -726,5 +726,52 @@
     ],
     "featured": "",
     "presenter": ""
+  },
+  {
+    "date": "2027",
+    "month": "",
+    "year": "2027",
+    "type": "poster",
+    "title": "Did Practice Follow the Evidence? National Trends in Intraoperative Leak Testing During Bariatric Surgery: An MBSAQIP 2020-2024 Analysis",
+    "venue": "Society of American Gastrointestinal and Endoscopic Surgeons (SAGES) 2027 Annual Meeting",
+    "conference": "SAGES 2027 Annual Meeting",
+    "location": "United States",
+    "cat": [
+      "bariatric",
+      "health_systems"
+    ],
+    "keywords": [
+      "Bariatric surgery",
+      "Metabolic surgery",
+      "Leak testing",
+      "MBSAQIP",
+      "National database",
+      "Practice patterns"
+    ],
+    "featured": "",
+    "presenter": "Alomar A"
+  },
+  {
+    "date": "2027",
+    "month": "",
+    "year": "2027",
+    "type": "poster",
+    "title": "Not All Bariatric Leaks Are Equal: Procedure-Specific Clinical Phenotypes After Primary Bariatric Surgery",
+    "venue": "Society of American Gastrointestinal and Endoscopic Surgeons (SAGES) 2027 Annual Meeting",
+    "conference": "SAGES 2027 Annual Meeting",
+    "location": "United States",
+    "cat": [
+      "bariatric"
+    ],
+    "keywords": [
+      "Bariatric surgery",
+      "Metabolic surgery",
+      "Anastomotic leak",
+      "Staple-line leak",
+      "Postoperative complications",
+      "MBSAQIP"
+    ],
+    "featured": "",
+    "presenter": "Alomar A"
   }
 ]
