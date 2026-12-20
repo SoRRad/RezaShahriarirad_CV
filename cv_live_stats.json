@@ -1,8 +1,8 @@
 {
   "generated": true,
   "source": "data/*.csv",
-  "citations": "3632",
-  "hindex": "25",
+  "citations": "3701",
+  "hindex": "26",
   "peerReviews": "149",
   "journals": "67",
   "manuscripts": "129",
@@ -11,5 +11,5 @@
   "secondAuth": "24",
   "lastAuth": "48",
   "corrAuth": "70",
-  "date": "November 17, 2026"
+  "date": "December 20, 2026"
 }
