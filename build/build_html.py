@@ -423,6 +423,9 @@ def _latest(data) -> str:
         meeting, _, honour = venue.partition(" · ")
         # Lead with the honour so it survives the one-line truncation.
         sub = f'{honour} · {str(t.get("conference", "")).strip() or meeting}' if honour else venue
+        presenter = str(t.get("presenter", "") or "").strip()
+        if presenter:
+            sub += f" · presented by {presenter}"
         items.append(("talk", _pres_month_year(t), t.get("title", ""), sub, "#presentations"))
     if not items:
         return ""
