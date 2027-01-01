@@ -5136,7 +5136,9 @@
     "year": "2026",
     "month": "Nov",
     "type": "original",
-    "tags": [],
+    "tags": [
+      "co-first"
+    ],
     "cat": [
       "bariatric"
     ],
