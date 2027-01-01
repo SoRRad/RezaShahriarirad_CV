@@ -63,6 +63,30 @@
     "presenter": ""
   },
   {
+    "date": "Jun 2026",
+    "month": "Jun",
+    "year": "2026",
+    "type": "poster",
+    "title": "Development and Technical Evaluation of a Specialty-Aware Retrieval-Augmented AI Assistant for Breast Reconstruction Patient Education: A Proof-of-Concept Study",
+    "venue": "Mayo Clinic AI Research Summit",
+    "conference": "Mayo Clinic AI Research Summit",
+    "location": "United States",
+    "cat": [
+      "plastic",
+      "machine_learning"
+    ],
+    "keywords": [
+      "Generative AI",
+      "Retrieval-augmented generation",
+      "Large language models",
+      "Patient education",
+      "Breast reconstruction",
+      "Plastic surgery"
+    ],
+    "featured": "",
+    "presenter": ""
+  },
+  {
     "date": "Apr 2026",
     "month": "Apr",
     "year": "2026",
